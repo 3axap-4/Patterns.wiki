@@ -4,6 +4,7 @@ It is mainly used to implement distributed event handling systems, in "event dri
 
 # Implementation details
 ![observer](https://user-images.githubusercontent.com/14804779/50540136-334d8480-0b9d-11e9-8d9a-52636b661925.png)
+
 ![observer_sequence](https://user-images.githubusercontent.com/14804779/50513964-4c2a3d00-0aac-11e9-93ed-c771d7e9758e.png)
 
 # Useful Links

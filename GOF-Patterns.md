@@ -1,0 +1,1 @@
+On this page presented review of GOF patterns

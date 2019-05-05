@@ -6,4 +6,4 @@ On this page presented review of enterprise application architecture patterns ba
 * [Transaction Script](https://github.com/3axap-4/Patterns/wiki/Transaction-Script)
 
 ### Base Patterns
-[Value Object](https://github.com/3axap-4/Patterns/wiki/Value-Object)
+* [Value Object](https://github.com/3axap-4/Patterns/wiki/Value-Object)

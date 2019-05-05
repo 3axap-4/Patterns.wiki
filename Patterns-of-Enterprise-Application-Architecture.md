@@ -7,3 +7,4 @@ On this page presented review of enterprise application architecture patterns ba
 
 ### Base Patterns
 * [Value Object](https://github.com/3axap-4/Patterns/wiki/Value-Object)
+* [Money](https://github.com/3axap-4/Patterns/wiki/Money)

@@ -4,3 +4,5 @@ On this page presented review of enterprise application architecture patterns ba
 
 ### Domain Logic Patterns 
 * [Transaction Script](https://github.com/3axap-4/Patterns/wiki/Transaction-Script)
+
+### Base Patterns
